@@ -1,0 +1,50 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Local databases, uploaded documents and generated vector indexes
+data/app.db
+data/raw_documents/*
+!data/raw_documents/.gitkeep
+data/vector_db/*
+!data/vector_db/.gitkeep
+
+# Generated model binaries
+models/*.pkl
+models/*.pickle
+models/*.joblib
+models/*.keras
+models/*.h5
+models/*.onnx
+models/*.pt
+models/*.pth
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/

@@ -1,0 +1,73 @@
+{
+  "labels": [
+    "Artificial Intelligence",
+    "Cloud Computing",
+    "Computer Vision",
+    "Cyber Security",
+    "Machine Learning",
+    "Natural Language Processing",
+    "Robotics"
+  ],
+  "test_accuracy": 0.9286,
+  "test_loss": 0.7642,
+  "training_examples": 89,
+  "validation_examples": 23,
+  "test_examples": 28,
+  "classification_report": {
+    "Artificial Intelligence": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Cloud Computing": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "Computer Vision": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Cyber Security": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "Machine Learning": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Natural Language Processing": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "Robotics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 0.9285714285714286,
+    "macro avg": {
+      "precision": 0.9428571428571428,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9206349206349207,
+      "support": 28.0
+    },
+    "weighted avg": {
+      "precision": 0.9428571428571428,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9206349206349207,
+      "support": 28.0
+    }
+  }
+}
