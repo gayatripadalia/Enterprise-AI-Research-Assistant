@@ -1,0 +1,28 @@
+ .github/workflows/ci.yml                           |   31 [32m+[m
+ Dockerfile                                         |   25 [32m+[m
+ LICENSE                                            |    0
+ README.md                                          |    2 [31m-[m
+ SECURITY.md                                        |    0
+ data/dataset/document_categories.csv               |  141 [32m+[m
+ docker-compose.yml                                 |   12 [32m+[m
+ frontend/index.html                                |   18 [32m+[m
+ frontend/package-lock.json                         | 1890 [32m+++++++++++[m
+ frontend/package.json                              |   27 [32m+[m
+ frontend/public/robots.txt                         |    2 [32m+[m
+ frontend/src/App.tsx                               | 2585 [32m+++++++++++++++[m
+ frontend/src/api.ts                                |  197 [32m++[m
+ frontend/src/main.tsx                              |   10 [32m+[m
+ frontend/src/styles.css                            | 3322 [32m++++++++++++++++++++[m
+ frontend/src/types.ts                              |  116 [32m+[m
+ frontend/tsconfig.app.json                         |   21 [32m+[m
+ frontend/tsconfig.json                             |    7 [32m+[m
+ frontend/tsconfig.node.json                        |   12 [32m+[m
+ frontend/vite.config.ts                            |   17 [32m+[m
+ .../AI-Research-Assistant.postman_collection.json  |  320 [32m++[m
+ render.yaml                                        |   19 [32m+[m
+ scripts/generate_sample_documents.py               |  100 [32m+[m
+ tests/__init__.py                                  |    0
+ tests/conftest.py                                  |   60 [32m+[m
+ tests/test_api.py                                  |  327 [32m++[m
+ tests/test_chunker.py                              |   36 [32m+[m
+ 27 files changed, 9295 insertions(+), 2 deletions(-)

@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: enterprise-ai-research-assistant
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: LLM_PROVIDER
+        value: local
+      - key: LOG_LEVEL
+        value: INFO
+      - key: CORS_ORIGINS
+        value: https://ai-research-assistant-y7l3.onrender.com
+      - key: PYTHONUNBUFFERED
+        value: "1"

@@ -1,0 +1,141 @@
+text,label
+"Knowledge representation and automated planning enable intelligent agents to reason over goals and actions.",Artificial Intelligence
+"Expert systems combine symbolic rules with inference engines for decision support.",Artificial Intelligence
+"Multi-agent search explores coordinated reasoning and goal-directed behavior.",Artificial Intelligence
+"Artificial intelligence planning algorithms select actions under uncertain observations.",Artificial Intelligence
+"A rational intelligent agent uses knowledge and search to solve complex problems.",Artificial Intelligence
+"Symbolic reasoning and heuristic search remain important branches of artificial intelligence.",Artificial Intelligence
+"Artificial intelligence systems use planning and knowledge graphs to support complex decisions.",Artificial Intelligence
+"An intelligent agent searches a state space and reasons about the consequences of actions.",Artificial Intelligence
+"Knowledge representation encodes facts that an artificial intelligence planner can infer.",Artificial Intelligence
+"Automated reasoning applies logical rules to answer questions in an expert system.",Artificial Intelligence
+"Artificial intelligence research studies rational agents that perceive and choose actions.",Artificial Intelligence
+"A planning agent evaluates possible actions with heuristic search before selecting a goal.",Artificial Intelligence
+"Expert systems explain decisions by tracing rules through a symbolic knowledge base.",Artificial Intelligence
+"Constraint satisfaction is used by artificial intelligence to solve scheduling problems.",Artificial Intelligence
+"Game-playing agents combine adversarial search with learned evaluation functions.",Artificial Intelligence
+"An artificial intelligence assistant reasons over structured knowledge to recommend actions.",Artificial Intelligence
+"Search algorithms let an intelligent agent navigate alternative plans and world states.",Artificial Intelligence
+"A knowledge graph supports inference and question answering in an expert system.",Artificial Intelligence
+"Artificial intelligence planning handles goals preconditions effects and uncertain actions.",Artificial Intelligence
+"Symbolic agents use logic knowledge and search for interpretable automated reasoning.",Artificial Intelligence
+"Supervised machine learning estimates a classification function from labeled training data.",Machine Learning
+"Gradient descent optimizes neural network parameters using minibatches and regularization.",Machine Learning
+"Regression models and engineered features predict continuous outcomes from historical data.",Machine Learning
+"Cross-validation measures generalization performance of a trained machine learning model.",Machine Learning
+"Ensemble classification combines decision trees to reduce variance and improve accuracy.",Machine Learning
+"Representation learning discovers predictive features directly from large training datasets.",Machine Learning
+"Machine learning classification predicts labels from features extracted from training examples.",Machine Learning
+"A neural network learns parameters by minimizing prediction loss with gradient descent.",Machine Learning
+"Training data is divided for model fitting validation and machine learning evaluation.",Machine Learning
+"Regularization and cross-validation reduce overfitting in a supervised learning model.",Machine Learning
+"An ensemble of decision trees improves machine learning classification robustness.",Machine Learning
+"Unsupervised machine learning groups feature vectors into clusters without labels.",Machine Learning
+"A regression algorithm learns a predictive relationship between numerical features.",Machine Learning
+"Feature engineering transforms raw records before fitting a machine learning classifier.",Machine Learning
+"Gradient boosted trees are evaluated on held-out data using precision and recall.",Machine Learning
+"A machine learning pipeline preprocesses data trains models and measures accuracy.",Machine Learning
+"Neural network optimization updates weights from the gradient of a loss function.",Machine Learning
+"Model selection compares supervised learning algorithms with cross-validation.",Machine Learning
+"A classifier estimates class probabilities from learned features and labeled data.",Machine Learning
+"Machine learning experiments track datasets hyperparameters metrics and model versions.",Machine Learning
+"Object detection localizes pedestrians and vehicles within camera images.",Computer Vision
+"Image segmentation assigns a semantic class to every pixel in a photograph.",Computer Vision
+"Convolutional networks learn visual features for image classification.",Computer Vision
+"Camera calibration and stereo geometry recover depth from multiple images.",Computer Vision
+"Visual recognition systems detect faces under changes in lighting and pose.",Computer Vision
+"An image encoder extracts spatial features for object tracking in video.",Computer Vision
+"Computer vision detects and classifies objects represented by pixels in digital images.",Computer Vision
+"A convolutional image model identifies visual patterns such as edges shapes and textures.",Computer Vision
+"Semantic segmentation labels every image pixel with a computer vision category.",Computer Vision
+"Object detection predicts bounding boxes and visual classes for items in a photograph.",Computer Vision
+"Computer vision estimates human pose from keypoints detected in camera frames.",Computer Vision
+"Optical flow tracks visual motion between consecutive video images.",Computer Vision
+"An image classification network maps pixel arrays to visual object labels.",Computer Vision
+"Computer vision pipelines resize images augment pixels and train convolutional filters.",Computer Vision
+"Depth estimation reconstructs three-dimensional geometry from stereo camera images.",Computer Vision
+"Visual feature matching aligns two photographs of the same scene.",Computer Vision
+"A camera-based inspection system uses computer vision to detect product defects.",Computer Vision
+"Image segmentation separates foreground objects from the visual background.",Computer Vision
+"Video analytics combines object detection tracking and visual recognition.",Computer Vision
+"Convolutional vision transformers encode image patches for visual classification.",Computer Vision
+"Transformer language models predict tokens and generate coherent natural language text.",Natural Language Processing
+"Named entity recognition extracts people organizations and locations from documents.",Natural Language Processing
+"Machine translation maps sentences between languages using attention mechanisms.",Natural Language Processing
+"Tokenization and linguistic parsing prepare text for natural language understanding.",Natural Language Processing
+"Question answering retrieves passages before a language model generates a response.",Natural Language Processing
+"Sentiment analysis classifies opinions expressed in customer text.",Natural Language Processing
+"Natural language processing converts sentences into tokens for a transformer language model.",Natural Language Processing
+"A language model learns contextual word representations from large text corpora.",Natural Language Processing
+"Text summarization uses natural language generation to condense long documents.",Natural Language Processing
+"Named entity extraction is a natural language processing sequence-labeling task.",Natural Language Processing
+"A transformer applies attention across tokens to understand document context.",Natural Language Processing
+"Natural language question answering finds passages and generates textual responses.",Natural Language Processing
+"Linguistic parsing identifies the grammatical structure of a sentence.",Natural Language Processing
+"A tokenizer maps words and subwords into language model identifiers.",Natural Language Processing
+"Text classification predicts sentiment intent or topic from natural language.",Natural Language Processing
+"Information extraction finds relations and entities in unstructured text.",Natural Language Processing
+"Machine translation uses a transformer encoder and decoder for multilingual text.",Natural Language Processing
+"Natural language generation produces fluent sentences from structured records.",Natural Language Processing
+"A retrieval augmented language model answers questions from document passages.",Natural Language Processing
+"Speech transcripts are processed with tokenization entity recognition and text summarization.",Natural Language Processing
+"Robot navigation combines lidar sensors with motion planning and localization.",Robotics
+"A robotic manipulator controls actuators to grasp objects in a workspace.",Robotics
+"Autonomous robots use sensor fusion for safe path planning.",Robotics
+"Inverse kinematics calculates joint angles for an industrial robot arm.",Robotics
+"Mobile robotics requires mapping localization control and obstacle avoidance.",Robotics
+"A collaborative robot detects contact and adjusts its trajectory around people.",Robotics
+"A mobile robot combines lidar sensors localization mapping and autonomous navigation.",Robotics
+"Robotic manipulators calculate joint motion to move an end effector toward a target.",Robotics
+"Motion planning finds a collision-free trajectory for a robot in a workspace.",Robotics
+"An autonomous robot fuses camera and range sensors before controlling its actuators.",Robotics
+"Robot localization estimates the vehicle pose within a previously constructed map.",Robotics
+"A robotic arm uses inverse kinematics and motor control to grasp an object.",Robotics
+"Simultaneous localization and mapping supports robot navigation in unknown buildings.",Robotics
+"Robotics control software converts a planned trajectory into actuator commands.",Robotics
+"A warehouse robot detects obstacles and replans its navigation path.",Robotics
+"Humanoid robotics coordinates sensors joints balance and walking control.",Robotics
+"A robot manipulator learns a grasp policy from force and vision sensors.",Robotics
+"Autonomous drones use robotic perception motion planning and feedback control.",Robotics
+"Collaborative robotics limits actuator force when a person enters the workspace.",Robotics
+"Robot operating software connects navigation sensors planners and motor controllers.",Robotics
+"Network intrusion detection identifies malicious traffic and cyber threats.",Cyber Security
+"Encryption and authentication protect sensitive data from unauthorized access.",Cyber Security
+"Malware analysis reveals attacker behavior and software vulnerabilities.",Cyber Security
+"Security teams patch vulnerabilities and monitor indicators of compromise.",Cyber Security
+"Zero trust access verifies every identity device and application request.",Cyber Security
+"Phishing detection reduces credential theft and account takeover risk.",Cyber Security
+"Cyber security monitoring detects network intrusion malware and unauthorized access.",Cyber Security
+"Encryption protects confidential information while authentication verifies user identity.",Cyber Security
+"A vulnerability scanner identifies security weaknesses that require patching.",Cyber Security
+"Malware analysis examines suspicious code and indicators of cyber compromise.",Cyber Security
+"Security incident response contains an attacker and restores affected systems.",Cyber Security
+"Multi-factor authentication reduces credential theft and unauthorized account access.",Cyber Security
+"A firewall blocks malicious network connections based on security policy.",Cyber Security
+"Cyber threat intelligence describes attacker infrastructure techniques and malware.",Cyber Security
+"Public key encryption secures data exchange between authenticated services.",Cyber Security
+"An intrusion detection system alerts security analysts to anomalous traffic.",Cyber Security
+"Secure software testing finds vulnerabilities before attackers can exploit them.",Cyber Security
+"Phishing emails attempt to steal passwords and bypass account security.",Cyber Security
+"A zero trust security model continuously authorizes each device and user.",Cyber Security
+"Ransomware is contained through endpoint detection backups and incident response.",Cyber Security
+"Cloud computing provisions virtual machines and elastic storage on demand.",Cloud Computing
+"Kubernetes orchestrates containers across a distributed computing cluster.",Cloud Computing
+"Serverless functions scale automatically in response to cloud events.",Cloud Computing
+"Microservice deployments use containers and service discovery for scalability.",Cloud Computing
+"Cloud platforms provide managed databases networking and observability.",Cloud Computing
+"Autoscaling adds compute capacity when distributed application traffic increases.",Cloud Computing
+"Cloud computing runs elastic virtual machines and managed storage in remote data centers.",Cloud Computing
+"Kubernetes deploys and scales application containers on a cloud cluster.",Cloud Computing
+"A serverless cloud function executes code in response to an event without managing servers.",Cloud Computing
+"Cloud autoscaling increases compute capacity when application demand rises.",Cloud Computing
+"Containerized microservices use cloud networking service discovery and load balancing.",Cloud Computing
+"A managed cloud database provides backups replication and automatic failover.",Cloud Computing
+"Infrastructure as code provisions virtual networks compute and storage resources.",Cloud Computing
+"Cloud observability collects logs metrics and traces from distributed services.",Cloud Computing
+"A virtual machine image is deployed across multiple cloud availability zones.",Cloud Computing
+"Kubernetes orchestration restarts failed containers and schedules workloads on nodes.",Cloud Computing
+"Object storage provides durable scalable data services for cloud applications.",Cloud Computing
+"Cloud platforms offer elastic computing managed queues and serverless APIs.",Cloud Computing
+"A microservice architecture scales independent containers behind a cloud load balancer.",Cloud Computing
+"Distributed cloud systems replicate data to maintain availability during failures.",Cloud Computing
