@@ -163,7 +163,7 @@ def test_classification_prediction_api(client):
 def test_frontend_is_served_from_application_root(client):
     response = client.get("/")
     assert response.status_code == 200
-    assert "ResearchOS" in response.text
+    assert "Enterprise AI Research Assistant" in response.text
     assert 'id="root"' in response.text
     assert response.headers["x-content-type-options"] == "nosniff"
     assert response.headers["x-frame-options"] == "DENY"
